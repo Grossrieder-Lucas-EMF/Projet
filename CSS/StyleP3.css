@@ -1,0 +1,13 @@
+div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+section {
+    display: flex;
+    flex-direction: row;
+    gap: 700px;
+}
+main {
+    flex-direction: column;
+}

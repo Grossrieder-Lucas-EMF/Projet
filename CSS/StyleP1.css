@@ -1,0 +1,13 @@
+section {
+  margin-top: 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 50px;
+
+}
+main {
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+}

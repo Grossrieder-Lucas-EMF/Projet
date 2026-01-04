@@ -1,0 +1,68 @@
+.headerUn{
+
+    background-color: #cc7c7c ;
+    padding: 2px;
+}
+.center {
+    text-align: center;
+}
+.headerDeux {
+background-color: rgb(97, 4, 4);
+padding: 3px;
+}
+section,aside {
+    border: inset #a3a8af 3px;
+}
+p {
+    background-color: white;
+    border: dotted 2px;
+    flex-wrap: wrap;
+}
+nav{
+    background-color: rgb(133, 129, 129);
+    padding : 8px ;
+}
+a {
+    padding: 1px;
+    border: dotted 2px;
+    background-color: rgb(226, 226, 226);
+}
+body {
+
+    background-color: rgb(196, 190, 190);
+}
+h2 {
+    
+    border: dotted 1px;
+  
+}
+h1 {
+    border: dotted 2px;
+
+}
+h3 {
+    border
+     : dotted 1px
+}
+th,tr,table{
+
+    border: black ridge 2px;
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    flex-direction: row;
+    justify-content: flex-start ;
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: flex-start; 
+
+}
+aside {
+    background-color: rgb(109, 141, 62);
+    padding: 5px;
+}
+img {
+    width: 500px;
+}

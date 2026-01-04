@@ -1,0 +1,25 @@
+section {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap : 700px
+}
+main {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    gap: 20px;
+    flex-direction: column;
+
+}
+div {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.nom {
+    display: flex;
+    align-items: flex-start;
+    flex-direction: column;
+ 
+}
